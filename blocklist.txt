@@ -290,3 +290,4 @@ portal.geteclipsermm.com
 g.cn
 connect.rom.miui.com
 www.qualcomm.cn
+gskill.cfd
