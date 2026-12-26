@@ -291,3 +291,6 @@ g.cn
 connect.rom.miui.com
 www.qualcomm.cn
 gskill.cfd
+storage.yandexcloud.net
+yandexadexchange.net
+yandexcloud.net
